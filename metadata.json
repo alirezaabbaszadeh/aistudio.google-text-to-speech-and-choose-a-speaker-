@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gemini Voice TTS",
+  "description": "An application that converts text to speech using the Gemini API. Type in text, select a pre-built voice, and hear it spoken aloud. This app requests microphone access for potential future voice-activated features, as cloning a user's voice is not yet supported by this model.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
